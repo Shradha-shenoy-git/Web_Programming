@@ -1,0 +1,20 @@
+<html>
+<head>
+<title></title>
+<body><CENTER>
+<h1>Change background color</h1>
+<button onclick="ChangeColor()">Change</button>
+
+<script>
+let color=["blue","yellow","green","orange"];
+let i=0;
+function ChangeColor(){
+document.body.style.backgroundColor=color[i];
+i++;
+
+if(i==color.length){
+i=0;
+}}
+</script></CENTER>
+</body>
+</html>
