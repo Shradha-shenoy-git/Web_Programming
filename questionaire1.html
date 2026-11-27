@@ -1,0 +1,103 @@
+<html>
+<head>
+<title>Questionaire</title>
+</head>
+
+<body><center><h1>ONLINE  EXAMINATION</center></h1>
+<form name="exam" onsubmit="return Submit1()" method="post">
+
+<label>Enter your Name: </label>
+<input type="text" name="name" id="name"> <br><br>
+
+
+<label>Register Number: </label>
+<input type="text" name="reg" id="reg"> <br><br>
+
+
+<label>Date: </label>
+<input type="date" name="date" id="date"> <br><br>
+
+
+
+<h1><center>QUESTIONS</center></h1>
+<h3><center>Attend all questions</center></h3> 
+
+<h4>1.What does HTML stand for?</h4>
+<input type="radio" name="q1" value="a" >HYPER TEXT MARKUP LANGUAGE<br>                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
+<input type="radio" name="q1" value="b" >HIGH TEXT MARKUP LANGUAGE<br>                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
+<input type="radio" name="q1" value="c" >SIMPLE TEXT MARKUP LANGUAGE<br>                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
+
+<h4>2.How many html tags  are available in html?</h4>
+<input type="radio" name="q2" value="a" >6<br>                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
+<input type="radio" name="q2" value="b" >4<br>                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
+<input type="radio" name="q2" value="c" >2<br>  
+
+<h4>3.What is the difference between opening and closing tags?</h4>
+<input type="radio" name="q3" value="a">Both have slash<br>                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
+<input type="radio" name="q3" value="b">Closing tag has a slash<br>                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
+<input type="radio" name="q3" value="c">There is no Difference<br>  
+
+<h4>4.which tag is used to create a hyperlink?</h4>
+<input type="radio" name="q4" value="a" >&lt;a&gt;<br>                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
+<input type="radio" name="q4" value="b" >&lt;p&gt;<br>                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
+<input type="radio" name="q4" value="c">&lt;h1&gt;<br>  
+
+<h4>5.which tag is used to insert an image?</h4>
+<input type="radio" name="q5" value="a" >&lt;img&gt;<br>                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
+<input type="radio" name="q5" value="b" >&lt;table&gt;<br>                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
+<input type="radio" name="q5" value="c">&lt;body&gt;<br> <br> 
+
+<center><input type="submit" value="Register">
+<input type="reset" value="Clear"></center>
+</form>
+
+
+
+
+<script>
+
+function Submit1()
+{
+
+if(document.exam.name.value=="" || document.exam.name.value==null)
+{
+alert("Name  cant be blank");
+return false;
+}
+
+if(document.exam.reg.value=="" || document.exam.reg.value==null)
+{
+alert("Enter register number");
+return false;
+}
+
+var m=0;
+
+if(document.exam.q1.value=="a")
+m=m+1;
+
+if(document.exam.q2.value=="a")
+m=m+1;
+
+if(document.exam.q3.value=="b")
+m=m+1;
+
+if(document.exam.q4.value=="a")
+m=m+1;
+
+if(document.exam.q5.value=="a")
+m=m+1;
+
+
+alert("Thankyou for attending the exam.Your score is "+m+" out of 5");
+return false;
+
+}
+</script>
+
+
+</body>
+</html>
+
+
+
