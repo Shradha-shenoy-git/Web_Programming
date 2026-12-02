@@ -33,7 +33,8 @@ elseif($amt>=100 && $amt<500)
 $gst=$amt*5/100;
 }
 else{
-   echo "No Discount";
+   echo "No GST Applied";
+$gst=0;
 }
 $payable=$amt+$gst;
 
